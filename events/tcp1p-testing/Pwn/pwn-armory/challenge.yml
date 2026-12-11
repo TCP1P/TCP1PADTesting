@@ -26,9 +26,6 @@ description: >
   flow that the SLA checker drives. Attackers: leak other teams' flags.
 type: AttackDefense
 category: Pwn
-flags:
-- flag{6f82eed2-bf02-4c0d-be95-f9a5c2ec41fb}
-- flag{48df1475-c6c4-4995-b71b-a069f65f8be1}
 container:
   memoryLimit: 256
   cpuCount: 1

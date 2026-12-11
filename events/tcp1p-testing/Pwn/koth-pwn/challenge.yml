@@ -19,7 +19,6 @@ description: |
   the binary while keeping the menu + legitimate (admin) crown working.
 
 type: "KingOfTheHill" # don't touch this value
-value: 1000 # don't touch this value (KotH is hold-scored, not flag-scored)
 
 # Player handout: the hill binary (built from ./src/Dockerfile — symbols match
 # the solver: do_crown@0x401226, is_admin@0x4038c0) plus hill.c + Dockerfile so
